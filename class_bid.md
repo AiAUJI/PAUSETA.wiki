@@ -36,8 +36,8 @@ Returns the value of this bid.
 **ArrayList\<Resource\> resources**  
 Resources that form this bid.
 
-**Agency bidder**
+**Agency bidder**  
 The bidder.
 
-**double value**
+**double value**  
 The total value of this bid.
