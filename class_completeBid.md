@@ -6,7 +6,7 @@ A CompleteBid is a list of bids that complete a requirement.
 
 ## Member functions
 * CompleteBid()
-* CompleteBid(ArrayList<Bid> bids)
+* CompleteBid(ArrayList\<Bid\> bids)
 * boolean addBid(Bid bid)
 * double getValue()
 
@@ -18,7 +18,7 @@ A CompleteBid is a list of bids that complete a requirement.
 **CompleteBid()**  
 Default constructor.
 
-**CompleteBid(ArrayList<Bid> bids)**  
+**CompleteBid(ArrayList\<Bid\> bids)**  
 Constructor.
 
 **boolean addBid(Bid bid)**  
