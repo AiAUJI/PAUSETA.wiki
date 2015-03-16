@@ -38,6 +38,9 @@ Adds a- resource to this bid and updates its value.
 Returns the value of this bid.
 
 ## Member variables description
+**UUID id**  
+Unique id for this Bid.
+
 **ArrayList\<Resource\> resources**  
 Resources that form this bid.
 
