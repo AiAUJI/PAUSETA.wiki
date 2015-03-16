@@ -9,7 +9,7 @@ A Resource is an entity that has its own characteristics and it is useful for an
 * Resource(String id, String type, Agency owner, Location location, double value)
 
 ## Member variables
-* String id
+* UUID id
 * String type
 * Agency owner
 * Location location
