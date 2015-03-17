@@ -7,7 +7,7 @@ Represents a simple or composite bid in some resources.
 ## Member functions
 * Bid()
 * Bid(ArrayList\<Resource\> resources, Agency bidder)
-* Bid(ArrayList\<Resource\> resources, Agency bidder, float value)
+* Bid(ArrayList\<Resource\> resources, Agency bidder, double value)
 * Bid(Resource resource, Agency bidder)
 * boolean addResource(Resource resource)
 * double getValue()
